@@ -11,6 +11,7 @@ Responsive personal portfolio website built with HTML, CSS, and JavaScript (no f
 - Home: short intro + image
 - About Me: personal info, interests, skills + CV download
 - Experience: academic or work experience
+- Research: research reports with stable PDF URLs
 - Projects: 3–7 projects with description + GitHub links
 - Contact: GitHub, Email, LinkedIn
 - Navigation Bar: usable on mobile and desktop
@@ -22,6 +23,12 @@ Responsive personal portfolio website built with HTML, CSS, and JavaScript (no f
 
 ## Live Demo
 - GitHub Pages: https://am-ma-karami.github.io/portfolio-2025
+
+## Research reports
+- REEFX: `research/REEFX_Research_Report.pdf`
+- Quantum Platonia’s Dilemma: `research/Quantum_Platonia_Dilemma_Report.pdf`
+
+The links point directly to files in this repository. To publish a revised version later without changing its URL, replace the PDF at the same path and push the update.
 
 ## Getting Started
 ```bash
