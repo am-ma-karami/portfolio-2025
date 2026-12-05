@@ -27,6 +27,7 @@ Responsive personal portfolio website built with HTML, CSS, and JavaScript (no f
 ## Research reports
 - REEFX: `research/REEFX_Research_Report.pdf`
 - Quantum Platonia’s Dilemma: `research/Quantum_Platonia_Dilemma_Report.pdf`
+- Maritime Transition Finance: `research/TR_E_Financing_Manuscript.pdf`
 
 The links point directly to files in this repository. To publish a revised version later without changing its URL, replace the PDF at the same path and push the update.
 
